@@ -3,7 +3,7 @@
 # Quire
 
 **A quiet EPUB reader for Windows, Mac, iPhone and Android.**
-Your books stay on your device. No account, no server, no tracking.
+I wanted an e-book reader that looked the way I liked and worked the way I wanted, so I built one.
 
 <img src="docs/screenshots/library.png" alt="Quire library on the desktop, with reading goals, the book you are reading and what comes next in its series" width="900">
 
