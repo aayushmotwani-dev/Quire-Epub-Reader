@@ -1,0 +1,20 @@
+name: Check project
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+      - name: Check reader and desktop entry points
+        run: |
+          test -s www/index.html
+          node --check electron/main.cjs
+          find electron -type f \( -name '*.cjs' -o -name '*.js' \) -exec node --check {} +
+          npm ci --ignore-scripts
+          npm ls --depth=0
