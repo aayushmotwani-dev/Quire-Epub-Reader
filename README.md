@@ -139,6 +139,10 @@ Quire has no backend. Books, highlights, notes, progress and goals live only on 
 - [node-unrar-js](https://github.com/YuJianrong/node-unrar.js) (MIT) with the RARLAB unRAR source, freeware (`www/vendor/unrar/`), for opening CBR comics
 - Screenshots use public-domain and openly licensed sample books.
 
+## License
+
+[MIT](LICENSE) for my own code. The fonts, the dictionary and the libraries listed under Credits keep their own licenses.
+
 ---
 
 [Aayush Motwani](https://github.com/aayushmotwani-dev) · [Engineering portfolio](https://aayushmotwani.vercel.app/)

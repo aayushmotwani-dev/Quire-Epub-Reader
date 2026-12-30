@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "description": "A quiet EPUB reader that keeps your books on your device.",
   "author": "Aayush Motwani",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "private": true,
   "main": "electron/main.cjs",
   "scripts": {
