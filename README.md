@@ -1,9 +1,10 @@
 <div align="center">
 
-# Quire
+# Quire — cross-platform EPUB reader
 
-**A quiet EPUB reader for Windows, Mac, iPhone and Android.**
-I wanted an e-book reader that looked the way I liked and worked the way I wanted, so I built one.
+**Windows · macOS · iPhone · Android**
+
+I built Quire around one reading interface, packaged with Electron for desktop and Capacitor for mobile. Turn pages from the corner, look up a word offline or highlight a passage and add a note.
 
 <img src="docs/screenshots/library.png" alt="Quire library on the desktop, with reading goals, the book you are reading and what comes next in its series" width="900">
 
@@ -137,3 +138,7 @@ Quire has no backend. Books, highlights, notes, progress and goals live only on 
 - [pdf.js](https://github.com/mozilla/pdf.js) by Mozilla, Apache 2.0 licence (`www/vendor/pdfjs/LICENSE`), for reading PDFs
 - [node-unrar-js](https://github.com/YuJianrong/node-unrar.js) (MIT) with the RARLAB unRAR source, freeware (`www/vendor/unrar/`), for opening CBR comics
 - Screenshots use public-domain and openly licensed sample books.
+
+---
+
+[Aayush Motwani](https://github.com/aayushmotwani-dev) · [Engineering portfolio](https://aayushmotwani.vercel.app/)
